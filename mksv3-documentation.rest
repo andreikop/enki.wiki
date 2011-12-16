@@ -1,3 +1,7 @@
+mksv3 documentation
+===================
+`internal documentation for developers <http://hlamer.github.com/mksv3/devindex.html>`_
+
 About the manual
 ----------------
 The best documentation - clear UI. We hope mksv3 has it.
@@ -5,8 +9,6 @@ The best documentation - clear UI. We hope mksv3 has it.
 This manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, probably you don't need mksv3.
 
 But, some topics still should be documented...
-
-**internal documentation for developers** are `here <http://hlamer.github.com/mksv3/devindex.html>`_
 
 Files
 -----
