@@ -1,5 +1,5 @@
-User manual
-===========
+mksv3 documentation
+===================
 
 About the manual
 ----------------
