@@ -1,1 +1,1 @@
-Welcome to the mksv3 wiki!
+`Documentation <https://github.com/hlamer/mksv3/wiki/mksv3-documentation>`_
