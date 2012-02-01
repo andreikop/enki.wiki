@@ -1,1 +1,1 @@
-`Documentation <https://github.com/hlamer/mksv3/wiki/mksv3-documentation>`_
+[[Documentation for users]]
