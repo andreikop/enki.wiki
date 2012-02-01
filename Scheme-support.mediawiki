@@ -16,3 +16,6 @@ Remember that you can use F8 to jump to dock, and Ctrl+Enter to return back to t
 
 ==== Debugging ====
 mksv3 does not support GUI debugging. But, you can use MIT Scheme interpreter functionality. See http://www.gnu.org/software/mit-scheme/
+
+==== Make mksv3 Scheme mode better ====
+hlamer: I created this mode for my SICP exercises. I'm not a experienced schemer, and not a emacs guru. If you know, now to enhance the mode, say me.
