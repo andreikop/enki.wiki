@@ -6,3 +6,5 @@ But, some topics still should be documented...
 
 * [[Tips and tricks]]
 * [[Scheme support]]
+
+'''If something in mksv3 is not clear, please ask the team to document it'''
