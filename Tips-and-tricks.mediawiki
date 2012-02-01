@@ -40,19 +40,19 @@ Press ''Esc'' to close it.
 
 === Advanced replacements ===
 mksv3 search functionality supports replacements with escape sequences and groups from regular expression.
-To insert ''\\n'' or other sequence, just enter it to the ''Replace'' field. Example:
+To insert ''\n'' or other sequence, just enter it to the ''Replace'' field. Example:
  <nowiki>
  replace text: "I want to break\nthis line"
- result"I want to break
+ result: "I want to break
  this line"
  </nowiki>
 
 [[List of supported sequences|http://docs.python.org/reference/lexical_analysis.html#string-literals]]
 
-If you don't want mksv3 replace your ''\\something'' sequences, escape it with additional slash: ''\\\\n''. Example:
+If you don't want mksv3 replace your ''\something'' sequences, escape it with additional slash: ''\\n''. Example:
  <nowiki>
  replace text: "I don't want to break\\nthis line"
- result"I don't want to break\nthis line"
+ result: "I don't want to break\nthis line"
  </nowiki>
 Groups from regular expression match are referenced as ''\\{number}''
 \1 - first submatch, \2 - second... Example:
@@ -60,5 +60,5 @@ Groups from regular expression match are referenced as ''\\{number}''
  text: "foo bar"
  pattern: "((\w+) (\w+))"
  replace text: "\1 replaced with \3 \2"
- result "foo bar replaced with bar foo"
+ result: "foo bar replaced with bar foo"
  </nowiki>
