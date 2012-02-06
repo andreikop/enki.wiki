@@ -1,6 +1,8 @@
 mksv3 supports MIT Scheme interpreter integration. It allows you to quickly execute code, which is contained in your current opened file, and to evaluate expressions interactively with REPL.
 
-[[MIT Scheme mode demo video]]
+[http://www.youtube.com/watch?feature=player_embedded&v=yr66IRF4__M Demo screencast]
+
+{{#ev:youtube|yr66IRF4__M}} 
 
 ==== Activating scheme mode ====
 # Make sure '''pygments''' (python-pygments) python package is installed
