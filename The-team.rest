@@ -17,7 +17,7 @@ aka **PasNox**
 
 Guy, who knows Qt better, than its developers do.
 
-Evgeny Golov
+Evgeni Golov
 ============
 .. image:: http://a1.twimg.com/profile_images/572763786/twitterProfilePhoto_reasonably_small.jpg
 
