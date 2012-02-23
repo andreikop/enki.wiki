@@ -2,11 +2,11 @@
 mksv3 developer
 
 ## Filipe Azevedo (PasNox)
-![Photo](http://static1.viadeo-static.com/servlet/photo?memberId=0021hzf8j3hnlelf&ts=946681200000&type=0)  
+![Photo](PasNox.jpg)  
 [[Monkey Studio|http://monkeystudio.org]] founder, maintainer and the most active developer.  
 Guy, who knows Qt better, than its developers do.  
 
 ## Evgeni Golov (Zhenech)
-![Photo](https://secure.gravatar.com/avatar/dc99bb7d8eb1b46c509f00925f486173?s=120&r=pg&d=https%3A%2F%2Fflattr.com%2F_img%2Faut11-user-placeholder-large.png)  
+![Photo](EvgenyGolov.jpg)  
 Monkey Studio Debian packager.  
-Our Debian guru  
+Our Debian guru
