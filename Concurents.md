@@ -22,3 +22,6 @@ IDEs:
 * [Eric](http://eric-ide.python-projects.org). In Python, Qt and QScintilla.
 * [CodeLite](http://codelite.org). WxWidget, seem to be good concurrent.
 * [Ninja IDE](http://ninja-ide.org) In PyQt
+
+Code component? 
+https://launchpad.net/codeaide
