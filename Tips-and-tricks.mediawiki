@@ -1,5 +1,5 @@
-The best documentation - clear UI. We hope mksv3 has it.
-This manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, probably you don't need mksv3.
+The best documentation - clear UI and behaviour. We hope mksv3 has it.
+This manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, you probably don't need mksv3.
 But, some topics still should be documented...
 
 == Tips and tricks ==
@@ -60,3 +60,6 @@ Groups from regular expression match are referenced as ''\\{number}''
  replace text: "\1 replaced with \3 \2"
  result: "foo bar replaced with bar foo"
  </nowiki>
+
+=== C++ ===
+Use ''Ctrl+I'' to quickly switch between header and implementation
