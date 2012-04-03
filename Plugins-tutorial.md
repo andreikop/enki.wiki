@@ -13,9 +13,6 @@ class Plugin:
     
     def del_(self):
         QMessageBox.information(None, "Hello, world", "Hello world plugin is shutting down")
-
-    def moduleConfiguratorClass(self):
-        return None
 ```
 
 
@@ -25,7 +22,6 @@ Plugin consists of next elements:
 * Class **Plugin**. mksv3 core searches for such class in the Python module or package and creates an instance.
 * Method **Plugin.__init__** shall initialize themselves in this method. Remember that initialization **must** be quick.
 * Method **Plugin.del_** shall terminate the plugin. Termination includes removing actions, which had been added to the main menu, removing dock widgets, disconnecting from signals, etc.
-* Method **moduleConfiguratorClass**. Shall return None, or [module configurator](http://hlamer.github.com/mksv3/core/uisettings.html#mks.core.uisettings.ModuleConfigurator)
 
 Plugin may be either **module or package**. Create packages, if your plugin contains more than one file. In this case Plugin class shall be defined in the \__init__.py.
 
