@@ -22,17 +22,17 @@ You also can sort documents manually, by dran-n-dropping items in the list
 Few tips to minimize mouse usage during your standard workflow.
 
 ==== Docks ====
-You can jump to any dock by pressing its shortcut. Press Esc when dock is focused to close it. Example:
+You can jump to any dock by pressing its shortcut. Press ''Esc'' when dock is focused to close it. Example:
 
-* ''F7'' - show File browser, move focus to it
-* ''F7,Esc'' - close File browser
+* ''Alt+F'' - show File browser, move focus to it
+* ''Alt+F,Esc'' - close File browser
 
 Press ''Ctrl+Esc'' to close all docks and search dialogue.
 
 ''Ctrl+Enter'' moves focus back to current document.
 
 ==== Search dialogue ====
-Press ''Ctrl(+Alt)+ F or R'' to jump to search dialogue.
+Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to search dialogue.
 
 Press ''Esc'' to close it.
 
