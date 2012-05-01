@@ -6,17 +6,21 @@ But, some topics still should be documented...
 === Files ===
 
 ==== Create file ====
-If mksv3 is executed from console with file names, it creates not existing files. You also can create a new file with Ctrl+N.
+If mksv3 is executed from console with file names, it creates not existing files. 
 
 ==== Open file ====
 Open file dialog usually opened in directory, where current file located.
 If you want to open file from some directory, sometimes it's quicker to select in the opened file list
-file from this directory, and only then press ''Ctrl+O''
+file from this directory, and only then press ''Ctrl+O'' or ''Ctrl+L''
 
 ==== Sort opened file list ====
 By default documents are sorted by URI. 
 If you want to change sort order (i.e. sort by opening order or file name), rightclick a list item and go to ''Sorting'' menu.
 You also can sort documents manually, by dran-n-dropping items in the list
+
+==== Locator ====
+mksv3 supports classic Open File dialog, which you see when press ''Ctrl+O''. But, it is terrible. With Locator (''Ctrl+L'') you can open files much quicker.
+
 
 === Focus and navigation ===
 Few tips to minimize mouse usage during your standard workflow.
