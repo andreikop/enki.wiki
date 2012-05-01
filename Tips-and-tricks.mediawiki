@@ -21,6 +21,13 @@ You also can sort documents manually, by dran-n-dropping items in the list
 ==== Locator ====
 mksv3 supports classic Open File dialog, which you see when press ''Ctrl+O''. But, it is terrible. With Locator (''Ctrl+L'') you can open files much quicker.
 
+==== File Browser ====
+File browser supports few shortcuts, which may be used, when tree is focused:
+
+* '''Backspace''' moves one level up
+* '''~''' (actually, '''`''') moves to home directory
+* '''.''' moves to directory, in which current file is located
+
 
 === Focus and navigation ===
 Few tips to minimize mouse usage during your standard workflow.
