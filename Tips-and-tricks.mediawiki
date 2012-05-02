@@ -3,6 +3,24 @@ This manual won't try to describe every button and menu. If you are having probl
 But, some topics still should be documented...
 
 == Tips and tricks ==
+=== Focus and navigation ===
+Few tips to minimize mouse usage during your standard workflow.
+
+==== Docks ====
+You can jump to any dock by pressing its shortcut. Press ''Esc'' when dock is focused to close it. Example:
+
+* ''Alt+F'' - show File browser, move focus to it
+* ''Alt+F,Esc'' - close File browser
+
+Press ''Ctrl+Esc'' to close all docks and search dialogue.
+
+''Ctrl+Enter'' moves focus back to current document.
+
+==== Search dialogue ====
+Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to search dialogue.
+
+Press ''Esc'' to close it.
+
 === Files ===
 
 ==== Create file ====
@@ -28,26 +46,29 @@ File browser supports few shortcuts, which may be used, when tree is focused:
 * '''~''' (actually, '''`''') moves to home directory
 * '''.''' moves to directory, in which current file is located
 
+=== Edit ===
+==== Line manipulations ====
+{|
+ |Alt+C
+ |Copy line(s)
+ |-
+ |Alt+V
+ |Paste line(s)
+ |-
+ |Alt+X
+ |Cut line(s)
+ |-
+ |Alt+Del
+ |Delete line(s)
+ |-
+ |Alt+Down
+ |Move line(s) down
+ |-
+ |Alt+Up
+ |Move line(s) up
+ |}
 
-=== Focus and navigation ===
-Few tips to minimize mouse usage during your standard workflow.
-
-==== Docks ====
-You can jump to any dock by pressing its shortcut. Press ''Esc'' when dock is focused to close it. Example:
-
-* ''Alt+F'' - show File browser, move focus to it
-* ''Alt+F,Esc'' - close File browser
-
-Press ''Ctrl+Esc'' to close all docks and search dialogue.
-
-''Ctrl+Enter'' moves focus back to current document.
-
-==== Search dialogue ====
-Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to search dialogue.
-
-Press ''Esc'' to close it.
-
-=== Advanced replacements ===
+==== Advanced replacements ====
 mksv3 search functionality supports replacements with escape sequences and groups from regular expression.
 To insert ''\n'' or other sequence, just enter it to the ''Replace'' field. Example:
  <nowiki>
