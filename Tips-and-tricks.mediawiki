@@ -4,22 +4,21 @@ But, some topics still should be documented...
 
 == Tips and tricks ==
 === Focus and navigation ===
-Few tips to minimize mouse usage during your standard workflow.
+Few tips to minimize mouse usage.
 
-==== Docks ====
-You can jump to any dock by pressing its shortcut. Press ''Esc'' when dock is focused to close it. Example:
-
+You can jump to any '''dock widget''' by pressing its shortcut.
+Example: 
 * ''Alt+F'' - show File browser, move focus to it
+
+Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to '''search dialogue''' and set focus to ''Search'' line
+
+''Esc'' '''closes''' focused widget. Example:
+
 * ''Alt+F,Esc'' - close File browser
 
-Press ''Ctrl+Esc'' to close all docks and search dialogue.
+''Shift+Esc'' '''closes all''' visible docks and search dialogue.
 
-''Ctrl+Enter'' moves focus back to current document.
-
-==== Search dialogue ====
-Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to search dialogue.
-
-Press ''Esc'' to close it.
+''Ctrl+Enter'' moves focus to '''current document'''
 
 === Files ===
 
@@ -41,32 +40,30 @@ mksv3 supports classic Open File dialog, which you see when press ''Ctrl+O''. Bu
 
 ==== File Browser ====
 File browser supports few shortcuts, which may be used, when tree is focused:
-
-* '''Backspace''' moves one level up
-* '''~''' (actually, '''`''') moves to home directory
-* '''.''' moves to directory, in which current file is located
+{|
+|Backspace || Move one level up
+|-
+|'''~''' (actually, '''`''') || Move to home directory
+|-
+|'''.''' (dot) || Move to directory, in which current file is located
+|}
 
 === Edit ===
 ==== Line manipulations ====
+
 {|
- |Alt+C
- |Copy line(s)
- |-
- |Alt+V
- |Paste line(s)
- |-
- |Alt+X
- |Cut line(s)
- |-
- |Alt+Del
- |Delete line(s)
- |-
- |Alt+Down
- |Move line(s) down
- |-
- |Alt+Up
- |Move line(s) up
- |}
+|Alt+C || Copy
+|-
+|Alt+V || Paste
+|-
+|Alt+X || Cut
+|-
+|Alt+Del || Delete
+|-
+|Alt+Down || Move down
+|-
+|Alt+Up || Move up
+|}
 
 ==== Advanced replacements ====
 mksv3 search functionality supports replacements with escape sequences and groups from regular expression.
