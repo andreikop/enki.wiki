@@ -4,7 +4,7 @@
 3. PyQt4 bindings
 4. QScintilla 2 and Python bindings. v2.4.1 or newer
 5. pyparsing
-6. pygments. Optional. Required for highlighting Scheme files
+6. pygments. (Optional. Required for highlighting Scheme files)
 ### Install on Debian and Debian based
 
    `apt-get install python libqt4-core libqt4-gui python-qt4 python-qscintilla2 python-pyparsing python-pygments`
@@ -16,7 +16,7 @@
    * http://www.riverbankcomputing.co.uk/software/pyqt/download
    * http://www.riverbankcomputing.co.uk/software/qscintilla/download
    * http://pyparsing.wikispaces.com/Download+and+Installation
-   * http://pygments.org/download/ (optional, for Scheme)
+   * http://pygments.org/download/ (Optional. Required for highlighting Scheme files)
 
 ## Unpack the arghive or clone git repo
 ## Setup mksv3
