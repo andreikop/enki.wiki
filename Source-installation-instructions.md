@@ -16,10 +16,14 @@
    * http://pyparsing.wikispaces.com/Download+and+Installation
    * http://pygments.org/download/ (Optional. Required for highlighting Scheme files)
 
-## Unpack the arghive or clone git repo
-## Setup mksv3
+## Get the sources
+####Git
+`git clone git://github.com/hlamer/mksv3.git`
+####Source archive
+Download from https://github.com/hlamer/mksv3/tags and unpack
+
+## Setup
     
     `./setup.py install`
 ## Enjoy
-
 Don't forget to send a bug report, if you are having some problems
