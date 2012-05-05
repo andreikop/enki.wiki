@@ -1,18 +1,16 @@
 ## Dependencies
 1. Python 2. Tested on v2.6.6 and v2.7.2
-2. Qt4 library. Tested on v4.6
-3. PyQt4 bindings
-4. QScintilla 2 and Python bindings. v2.4.1 or newer
-5. pyparsing
-6. pygments. (Optional. Required for highlighting Scheme files)
+2. PyQt4
+3. QScintilla 2 and Python bindings. v2.4.1 or newer
+4. pyparsing
+5. pygments. (Optional. Required for highlighting Scheme files)
 ### Install on Debian and Debian based
 
-   `apt-get install python libqt4-core libqt4-gui python-qt4 python-qscintilla2 python-pyparsing python-pygments`
+   `apt-get install python python-qt4 python-qscintilla2 python-pyparsing python-pygments`
 ### Install on other Unixes
    Find and install listed packages with your package manager
 ### Install on other systems
    * http://python.org/download/
-   * http://qt.nokia.com/downloads/
    * http://www.riverbankcomputing.co.uk/software/pyqt/download
    * http://www.riverbankcomputing.co.uk/software/qscintilla/download
    * http://pyparsing.wikispaces.com/Download+and+Installation
