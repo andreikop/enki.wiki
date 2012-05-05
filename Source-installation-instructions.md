@@ -1,6 +1,6 @@
 ## Dependencies
 1. Python 2. Tested on v2.6.6 and v2.7.2
-2. Qt4 library. Tested on v4.6.3
+2. Qt4 library. Tested on v4.6
 3. PyQt4 bindings
 4. QScintilla 2 and Python bindings. v2.4.1 or newer
 5. pyparsing
