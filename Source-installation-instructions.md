@@ -3,10 +3,11 @@
 2. PyQt4
 3. QScintilla 2 and Python bindings. v2.4.1 or newer
 4. pyparsing
-5. pygments. (Optional. Required for highlighting Scheme files)
+5. pygments. (Optional, for highlighting Scheme files)
+6. markdown. (Optional, for Markdown preview)
 ### Install on Debian and Debian based
 
-   `apt-get install python python-qt4 python-qscintilla2 python-pyparsing python-pygments`
+   `apt-get install python python-qt4 python-qscintilla2 python-pyparsing python-pygments python-markdown`
 ### Install on other Unixes
    Find and install listed packages with your package manager
 ### Install on other systems
@@ -14,7 +15,8 @@
    * http://www.riverbankcomputing.co.uk/software/pyqt/download
    * http://www.riverbankcomputing.co.uk/software/qscintilla/download
    * http://pyparsing.wikispaces.com/Download+and+Installation
-   * http://pygments.org/download/ (Optional. Required for highlighting Scheme files)
+   * http://pygments.org/download/ (Optional, for highlighting Scheme files)
+   * http://packages.python.org/Markdown/install.html (Optional, for Markdown preview)
 
 ## Get the sources
 ####Git
