@@ -1,4 +1,4 @@
-This page gives very brief introduction to plugin interface. See [documentation for developers](http://hlamer.github.com/mksv3/api/index.html) for full information.
+This page gives very brief introduction to plugin interface. See [plugin API documentation](http://hlamer.github.com/mksv3/api/index.html) for full information.
 
 ## Hello world plugin
 To create "Hello, world" plugin, go to mksv3 sources directory, and create file **mks/plugins/helloworld.py** with the next code:
