@@ -92,3 +92,5 @@ Groups from regular expression match are referenced as ''\\{number}''
 
 === C++ ===
 Use ''Ctrl+I'' to quickly switch between header and implementation
+=== Scheme ===
+mksv3 supports Scheme REPL integration. See [http://hlamer.github.com/mksv3/scheme.html this post]
