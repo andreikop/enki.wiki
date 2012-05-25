@@ -4,7 +4,6 @@ The best documentation - clear UI and behaviour. We hope mksv3 has it.
 This manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, you probably don't need mksv3.
 But, some topics still should be documented...
 
-== Tips and tricks ==
 === Focus and navigation ===
 Few tips to minimize mouse usage.
 
@@ -50,7 +49,7 @@ File browser supports few shortcuts, which may be used, when tree is focused:
 |'''.''' (dot) || Move to directory, in which current file is located
 |}
 
-=== Edit ===
+=== Editing ===
 ==== Line manipulations ====
 
 {|
