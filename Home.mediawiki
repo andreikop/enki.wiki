@@ -1,2 +1,2 @@
-* [[Documentation for users]]
+* [[User manual]]
 * [[Team]]
