@@ -1,6 +1,0 @@
-Internal documentation for developers is [[here|http://hlamer.github.com/mksv3/devindex.html]]
-
-* [[Tips and tricks]]
-* [[Scheme support]]
-
-'''If something in mksv3 is not clear, please ask the team to simplify or document it'''
