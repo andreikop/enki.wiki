@@ -9,7 +9,7 @@ from mks.core.core import core
 
 class Plugin:
     def __init__(self):
-        core.messageToolBar().appendMessage("Hello, world!")
+        core.mainWindow().appendMessage("Hello, world!")
     
     def del_(self):
         QMessageBox.information(None, "Hello, world", "Hello world plugin is shutting down")
