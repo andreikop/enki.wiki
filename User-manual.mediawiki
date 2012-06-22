@@ -82,8 +82,7 @@ If you don't want mksv3 replace your ''\something'' sequences, escape it with ad
  replace text: "I don't want to break\\nthis line"
  result: "I don't want to break\nthis line"
  </nowiki>
-Groups from regular expression match are referenced as ''\\{number}''
-\1 - first submatch, \2 - second... Example:
+Groups from regular expression match are referenced as ''\{number}''. ''\1'' - first submatch, ''\2'' - second... Example:
  <nowiki>
  text: "foo bar"
  pattern: "((\w+) (\w+))"
