@@ -66,10 +66,8 @@ class Plugin:
         """UI settings dialogue is about to execute.
         Add own options
         """
-        dialog.appendOption(ChoiseOption(dialog, core.config(), "Modes/Scheme/Enabled",
-                                       {widget.rbWhenOpened: "whenOpened",
-                                        widget.rbNever: "never",
-                                        widget.rbAlways: "always"}))
+        # NOTE leInterpreterPath QLineEdit already exists in UISettings
+        # But, you can add your widgets and even pages dynamically
         dialog.appendOption(TextOption(dialog, core.config(), "Modes/Scheme/InterpreterPath", widget.leInterpreterPath))
 
     def _applySettings(self):
