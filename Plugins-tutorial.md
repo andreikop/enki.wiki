@@ -56,24 +56,24 @@ core.workspace().documentOpened.connect(self.applyLanguageToDocument)
 
 ### Add my own settings to the settings dialog
 ```python
-from mks.core.uisettings import ModuleConfigurator, ChoiseOption, TextOption
-class Configurator(ModuleConfigurator):
-    def __init__(self, dialog):
-        ModuleConfigurator.__init__(self, dialog)
-        
-        from mitscheme import MitSchemeSettings
-        widget = MitSchemeSettings(dialog)
-        dialog.appendPage(u"Modes/MIT Scheme", widget, QIcon(':/mksicons/languages/scheme.png'))
+from mks.core.uisettings import ChoiseOption, TextOption
 
-        # Options
-        self._options = [ ChoiseOption(dialog, core.config(), "Modes/Scheme/Enabled",
+core.uiSettingsManager().dialogAccepted.connect(self._applySettings)
+core.uiSettingsManager().aboutToExecute.connect(self._onSettingsDialogAboutToExecute)
+
+class Plugin:
+    def _onSettingsDialogAboutToExecute(self, dialog):
+        """UI settings dialogue is about to execute.
+        Add own options
+        """
+        dialog.appendOption(ChoiseOption(dialog, core.config(), "Modes/Scheme/Enabled",
                                        {widget.rbWhenOpened: "whenOpened",
                                         widget.rbNever: "never",
-                                        widget.rbAlways: "always"}),
-                          TextOption(dialog, core.config(), "Modes/Scheme/InterpreterPath", widget.leInterpreterPath)
-                        ]
+                                        widget.rbAlways: "always"}))
+        dialog.appendOption(TextOption(dialog, core.config(), "Modes/Scheme/InterpreterPath", widget.leInterpreterPath))
 
-class Plugin(QObject):
-    def moduleConfiguratorClass(self):
-        return Configurator
+    def _applySettings(self):
+        """Apply settings. Called by configurator class
+        """
+        self._interpreter.setPath(core.config()["Modes"]["Scheme"]["InterpreterPath"])
 ```
