@@ -1,77 +1,158 @@
 This page gives very brief introduction to plugin interface. See [plugin API documentation](http://mksv3.rtfd.org) for full information.
 
 ## Hello world plugin
-To create "Hello, world" plugin, go to mksv3 sources directory, and create file **mks/plugins/helloworld.py** with the next code:
+Let's create our first plugin. This manual gives step-by-step instructions. Final code may be found at *mks/example-plugin/helloworld.py*. If you want to test it quicly, just copy this file to *mks/plugins/* and restart MkS.
+
+### The beginning
+For creating "Hello, world" plugin, go to mksv3 sources directory, and create file *mks/plugins/helloworld.py* with the next code:
 ```python
 from PyQt4.QtGui import QMessageBox
 
+# core is main mks.core singletone. It is usually used for getting pointers to other singletones
 from mks.core.core import core
 
 class Plugin:
+    """During initialization, core imports all modules and packages in mks/plugins directory,
+    searches for Plugin class in every module and creates an instance
+    """
     def __init__(self):
-        core.mainWindow().appendMessage("Hello, world!")
+        QMessageBox.information(core.mainWindow(), "Hello, world", "Plugin loaded")
     
     def del_(self):
-        QMessageBox.information(None, "Hello, world", "Hello world plugin is shutting down")
+        """This method is called by core for each plugin during termination
+        """
+        QMessageBox.information(core.mainWindow(), "Hello, world", "Plugin terminated")
 ```
+Now restart MkS and see, that your plugin is loaded
 
-
-## Plugin interface
-Plugin consists of next elements:
-
-* Class **Plugin**. mksv3 core searches for such class in the Python module or package and creates an instance.
-* Method **Plugin.__init__** shall initialize themselves in this method. Remember that initialization **must** be quick.
-* Method **Plugin.del_** shall terminate the plugin. Termination includes removing actions, which had been added to the main menu, removing dock widgets, disconnecting from signals, etc.
-
-Plugin may be either **module or package**. Create packages, if your plugin contains more than one file. In this case Plugin class shall be defined in the \__init__.py.
-
-## How do I..
-This section contains few examples of core usage. It is intended to give basic idea about plugins creation. Remember, that full documentation is [here](http://hlamer.github.com/mksv3/devindex.html).
-
-### Add my action to the main menu
+### Add new action to the main menu
 ```python
-action = core.actionManager().addAction( "mHelp/aAboutQt", self.tr('About &Qt...'), QIcon(':mksicons/qt.png'))
+class Plugin:
+    def __init__(self):
+        self._addAction()
+
+    def _addAction(self):
+        """Add action to main menu
+        This action uses embedded icons. You can find list of icons in icons/ directory at project root
+        """
+        action = core.actionManager().addAction( "mHelp/aSayHello",
+                                                 "Say Hello...",
+                                                 QIcon(':mksicons/monkey.png'))
+        core.actionManager().setDefaultShortcut(action, "Ctrl+Alt+Shift+H")
+        action.triggered.connect(self._sayHello)
+        
+    def _sayHello(self):
+        """Handler for main menu action
+        """
+        QMessageBox.information(core.mainWindow(), "Hello, world", "Menu action has been triggered!")
+
 ```
+Don't forget to add import QIcon at the top of file.
+
+Now run MkS and check, if you have action in *Help* menu. You even might go to *Settings->Application shortcuts* and set new shortcut for it.
 
 ### Add dock widget to the main window
 ```python
-from mks.fresh.dockwidget.pDockWidget import pDockWidget
-class MitSchemeDock(pDockWidget):
-...
+import mks.widgets.dockwidget
 
-self._dock = MitSchemeDock(self._mitScheme.widget())
-core.mainWindow().addDockWidget(Qt.BottomDockWidgetArea, self._dock)
-```
-
-### Read and write settings of my plugin
-```python
-filters = core.config()["FileBrowser"]["NegativeFilter"]  # read
-core.config()["FileBrowser"]["NegativeFilter"] = filters # write
-```
-
-### Get notified, when new file had been opened
-```python
-core.workspace().documentOpened.connect(self.applyLanguageToDocument)
-```
-
-### Add my own settings to the settings dialog
-```python
-from mks.core.uisettings import ChoiseOption, TextOption
-
-core.uiSettingsManager().dialogAccepted.connect(self._applySettings)
-core.uiSettingsManager().aboutToExecute.connect(self._onSettingsDialogAboutToExecute)
+class MyDock(mks.widgets.dockwidget.DockWidget):
+    def __init__(self):
+        mks.widgets.dockwidget.DockWidget.__init__(self)
+        self.label = QLabel("This is Hello World dock")
+        self.setWidget(self.label)
+        self.setObjectName("Hello dock")
+        self.setWindowTitle("Hello dock")
+        self.setWindowIcon(QIcon(":mksicons/help.png"))
+        self.showAction().setShortcut("Alt+H")
 
 class Plugin:
+    def __init__(self):
+        self._createDock()
+
+    def _createDock(self):
+        """Create dock widget and add it to main window
+        """
+        self._dock = MyDock()
+        core.mainWindow().addDockWidget(Qt.RightDockWidgetArea, self._dock)
+```
+
+### Read and write settings from the config
+```python
+class Plugin:
+    def __init__(self):
+        self._readSettings()
+
+    def _readSettings(self):
+        """Read settings from core configuration file
+        """
+        if not "HelloWorld" in core.config():  # first start
+            core.config()["HelloWorld"] = {}
+            core.config()["HelloWorld"]["VeryImportantSetting"] = "the correct value"
+        self._dock.label.setText('Option value: %s' % core.config()["HelloWorld"]["VeryImportantSetting"])
+
+    def _writeSettings(self):
+        """This method is never called.
+        Just an example implementation
+        """
+        core.config()["HelloWorld"]["VeryImportantSetting"] = "new value"
+        # Don't forget to flush config!
+        # if settings has been edited with main settings dialogue, it will be flushed automatically
+        core.config().flush()
+```
+Here we dynamically add our option to the main configuration file during first start.
+You also can edit *mks/config/mksv3.default.json*
+
+### Get notified, when something intersting happens
+```python
+class Plugin:
+    def __init__(self):
+        core.workspace().currentDocumentChanged.connect(self._onDocumentChanged)
+
+    def _onDocumentChanged(self, old, new):
+        """Current document has been changed. Let's notify the user
+        """
+        if new is not None:
+            core.mainWindow().appendMessage("Current file is '%s'" % new.fileName(), 1000)
+```
+Check the API docs for other useful signals
+
+### Add my options to the settings dialogue
+```python
+from mks.core.uisettings import TextOption
+
+class SettingsPage(QWidget):
+    """Settings page for Hello World plugin
+    """
+    def __init__(self, parent):
+        QWidget.__init__(self, parent)
+        self._layout = QHBoxLayout(self)
+        self._label = QLabel("Very important option", self)
+        self._layout.addWidget(self._label)
+        self.edit = QLineEdit(self)
+        self._layout.addWidget(self.edit)
+
+class Plugin:
+    def __init__(self):
+        core.uiSettingsManager().dialogAccepted.connect(self._applySettings)
+        core.uiSettingsManager().aboutToExecute.connect(self._onSettingsDialogAboutToExecute)
+
+    def _applySettings(self):
+        """Dialog has been accepted. Apply settings
+        """
+        self._dock.label.setText('Option value: %s' % core.config()["HelloWorld"]["VeryImportantOption"])
+    
     def _onSettingsDialogAboutToExecute(self, dialog):
         """UI settings dialogue is about to execute.
         Add own options
         """
-        # NOTE leInterpreterPath QLineEdit already exists in UISettings
-        # But, you can add your widgets and even pages dynamically
-        dialog.appendOption(TextOption(dialog, core.config(), "Modes/Scheme/InterpreterPath", widget.leInterpreterPath))
+        page = SettingsPage(dialog)
+        dialog.appendPage(u"Hello World", page, QIcon(':/mksicons/help.png'))
 
-    def _applySettings(self):
-        """Apply settings. Called by configurator class
-        """
-        self._interpreter.setPath(core.config()["Modes"]["Scheme"]["InterpreterPath"])
+        # Options
+        dialog.appendOption(TextOption(dialog, core.config(), "HelloWorld/VeryImportantOption", page.edit))
 ```
+Now go to *Edit->Settings->Hello World*, edit the text and check, if it is updated on UI. Than restart MkS and check, if new value has been loaded from settings.
+
+
+Congratulations! We just have created absolutelly useless plugin. And you are ready to create something more valuable.
+Full [plugin API documentation](http://mksv3.rtfd.org) and MkS team will help you.
