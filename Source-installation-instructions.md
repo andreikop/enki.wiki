@@ -20,9 +20,9 @@
 
 ## Get the sources
 ####Git
-`git clone git://github.com/hlamer/mksv3.git`
+`git clone git://github.com/hlamer/enki.git`
 ####Source archive
-Download from https://github.com/hlamer/mksv3/tags and unpack
+Download from https://github.com/hlamer/enki/tags and unpack
 
 ## Setup
     

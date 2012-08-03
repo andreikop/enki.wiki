@@ -1,18 +1,19 @@
-This page gives very brief introduction to plugin interface. See [plugin API documentation](http://mksv3.rtfd.org) for full information.
+This page gives very brief introduction to plugin interface. See [plugin API documentation](http://enki.rtfd.org) for full information.
 
 ## Hello world plugin
-Let's create our first plugin. This manual gives step-by-step instructions. Final code may be found at *mks/example-plugin/helloworld.py*. If you want to test it quicly, just copy this file to *mks/plugins/* and restart MkS.
+Let's create our first plugin. This manual gives step-by-step instructions. Final code may be found at *enkilib/example-plugin/helloworld.py*. If you want to test it quicly, just copy this file to *enkilib/plugins/* and restart Enki.
 
 ### The beginning
-For creating "Hello, world" plugin, go to mksv3 sources directory, and create file *mks/plugins/helloworld.py* with the next code:
+For creating "Hello, world" plugin, go to Enki sources directory, and create file *enkilib/plugins/helloworld.py* with the next code:
+
 ```python
 from PyQt4.QtGui import QMessageBox
 
-# core is main mks.core singletone. It is usually used for getting pointers to other singletones
-from mks.core.core import core
+# core is main enkilib.core singletone. It is usually used for getting pointers to other singletones
+from enkilib.core.core import core
 
 class Plugin:
-    """During initialization, core imports all modules and packages in mks/plugins directory,
+    """During initialization, core imports all modules and packages in enkilib/plugins directory,
     searches for Plugin class in every module and creates an instance
     """
     def __init__(self):
@@ -23,9 +24,10 @@ class Plugin:
         """
         QMessageBox.information(core.mainWindow(), "Hello, world", "Plugin terminated")
 ```
-Now restart MkS and see, that your plugin is loaded
+Now restart Enki and see, that your plugin is loaded
 
 ### Add new action to the main menu
+
 ```python
 class Plugin:
     def __init__(self):
@@ -37,7 +39,7 @@ class Plugin:
         """
         action = core.actionManager().addAction( "mHelp/aSayHello",
                                                  "Say Hello...",
-                                                 QIcon(':mksicons/monkey.png'))
+                                                 QIcon(':enkiicons/enki.png'))
         core.actionManager().setDefaultShortcut(action, "Ctrl+Alt+Shift+H")
         action.triggered.connect(self._sayHello)
         
@@ -49,20 +51,20 @@ class Plugin:
 ```
 Don't forget to add import QIcon at the top of file.
 
-Now run MkS and check, if you have action in *Help* menu. You even might go to *Settings->Application shortcuts* and set new shortcut for it.
+Now run Enki and check, if you have action in *Help* menu. You even might go to *Settings->Application shortcuts* and set new shortcut for it.
 
 ### Add dock widget to the main window
 ```python
-import mks.widgets.dockwidget
+import enkilib.widgets.dockwidget
 
-class MyDock(mks.widgets.dockwidget.DockWidget):
+class MyDock(enkilib.widgets.dockwidget.DockWidget):
     def __init__(self):
-        mks.widgets.dockwidget.DockWidget.__init__(self)
+        enkilib.widgets.dockwidget.DockWidget.__init__(self)
         self.label = QLabel("This is Hello World dock")
         self.setWidget(self.label)
         self.setObjectName("Hello dock")
         self.setWindowTitle("Hello dock")
-        self.setWindowIcon(QIcon(":mksicons/help.png"))
+        self.setWindowIcon(QIcon(":enkiicons/help.png"))
         self.showAction().setShortcut("Alt+H")
 
 class Plugin:
@@ -100,7 +102,7 @@ class Plugin:
         core.config().flush()
 ```
 Here we dynamically add our option to the main configuration file during first start.
-You also can edit *mks/config/mksv3.default.json*
+You also can edit *enkilib/config/enki.default.json*
 
 ### Get notified, when something intersting happens
 ```python
@@ -118,7 +120,7 @@ Check the API docs for other useful signals
 
 ### Add my options to the settings dialogue
 ```python
-from mks.core.uisettings import TextOption
+from enkilib.core.uisettings import TextOption
 
 class SettingsPage(QWidget):
     """Settings page for Hello World plugin
@@ -146,13 +148,13 @@ class Plugin:
         Add own options
         """
         page = SettingsPage(dialog)
-        dialog.appendPage(u"Hello World", page, QIcon(':/mksicons/help.png'))
+        dialog.appendPage(u"Hello World", page, QIcon(':/enkiicons/help.png'))
 
         # Options
         dialog.appendOption(TextOption(dialog, core.config(), "HelloWorld/VeryImportantOption", page.edit))
 ```
-Now go to *Edit->Settings->Hello World*, edit the text and check, if it is updated on UI. Than restart MkS and check, if new value has been loaded from settings.
+Now go to *Edit->Settings->Hello World*, edit the text and check, if it is updated on UI. Than restart Enki and check, if new value has been loaded from settings.
 
 
 Congratulations! We just have created absolutelly useless plugin. And you are ready to create something more valuable.
-Full [plugin API documentation](http://mksv3.rtfd.org) and MkS team will help you.
+Full [plugin API documentation](http://enki.rtfd.org) and Enki team will help you.

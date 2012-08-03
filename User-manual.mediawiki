@@ -1,7 +1,7 @@
-Internal documentation for developers is [[here|http://hlamer.github.com/mksv3/devindex.html]]
+Internal documentation for developers is [[here|http://hlamer.github.com/enki/devindex.html]]
 
-The best documentation - clear UI and behaviour. We hope mksv3 has it.
-This manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, you probably don't need mksv3.
+The best documentation - clear UI and behaviour. We hope Enki has it.
+This manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, you probably don't need Enki.
 But, some topics still should be documented...
 
 === Focus and navigation ===
@@ -24,7 +24,7 @@ Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump
 === Files ===
 
 ==== Create file ====
-If mksv3 is executed from console with file names, it creates not existing files. 
+If enki is executed from console with file names, it creates not existing files. 
 
 ==== Open file ====
 Open file dialog usually opened in directory, where current file located.
@@ -37,7 +37,7 @@ If you want to change sort order (i.e. sort by opening order or file name), righ
 You also can sort documents manually, by dran-n-dropping items in the list
 
 ==== Locator ====
-mksv3 supports classic Open File dialog, which you see when press ''Ctrl+O''. But, it is terrible. With Locator (''Ctrl+L'') you can open files much quicker.
+Enki supports classic Open File dialog, which you see when press ''Ctrl+O''. But, it is terrible. With Locator (''Ctrl+L'') you can open files much quicker.
 
 ==== File Browser ====
 File browser supports few shortcuts, which may be used, when tree is focused:
@@ -67,7 +67,7 @@ File browser supports few shortcuts, which may be used, when tree is focused:
 |}
 
 ==== Advanced replacements ====
-mksv3 search functionality supports replacements with escape sequences and groups from regular expression.
+Enki search functionality supports replacements with escape sequences and groups from regular expression.
 To insert ''\n'' or other sequence, just enter it to the ''Replace'' field. Example:
  <nowiki>
  replace text: "I want to break\nthis line"
@@ -77,7 +77,7 @@ To insert ''\n'' or other sequence, just enter it to the ''Replace'' field. Exam
 
 [[List of supported sequences|http://docs.python.org/reference/lexical_analysis.html#string-literals]]
 
-If you don't want mksv3 replace your ''\something'' sequences, escape it with additional slash: ''\\n''. Example:
+If you don't want Enki replace your ''\something'' sequences, escape it with additional slash: ''\\n''. Example:
  <nowiki>
  replace text: "I don't want to break\\nthis line"
  result: "I don't want to break\nthis line"
@@ -93,6 +93,6 @@ Groups from regular expression match are referenced as ''\{number}''. ''\1'' - f
 === C++ ===
 Use ''Ctrl+I'' to quickly switch between header and implementation
 === Scheme ===
-mksv3 supports Scheme REPL integration. See [http://hlamer.github.com/mksv3/scheme.html this page]
+Enki supports Scheme REPL integration. See [http://hlamer.github.com/enki/scheme.html this page]
 
-'''If something in mksv3 is not clear, please ask the team to simplify or document it'''
+'''If something in Enki is not clear, please ask the team to simplify or document it'''

@@ -1,4 +1,4 @@
-Table below contains mksv3 keyboard map. It is created to make sure, that keyboard map is consistent and does not have conflicts. Check the map, if you are going to introduce new shortcut.
+Table below contains Enki keyboard map. It is created to make sure, that keyboard map is consistent and does not have conflicts. Check the map, if you are going to introduce new shortcut.
 
 It is not fully filled currently.
 
