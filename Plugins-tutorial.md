@@ -1,19 +1,19 @@
 This page gives very brief introduction to plugin interface. See [plugin API documentation](http://enki.rtfd.org) for full information.
 
 ## Hello world plugin
-Let's create our first plugin. This manual gives step-by-step instructions. Final code may be found at *enkilib/example-plugin/helloworld.py*. If you want to test it quicly, just copy this file to *enkilib/plugins/* and restart Enki.
+Let's create our first plugin. This manual gives step-by-step instructions. Final code may be found at *enki/example-plugin/helloworld.py*. If you want to test it quicly, just copy this file to *enki/plugins/* and restart Enki.
 
 ### The beginning
-For creating "Hello, world" plugin, go to Enki sources directory, and create file *enkilib/plugins/helloworld.py* with the next code:
+For creating "Hello, world" plugin, go to Enki sources directory, and create file *enki/plugins/helloworld.py* with the next code:
 
 ```python
 from PyQt4.QtGui import QMessageBox
 
-# core is main enkilib.core singletone. It is usually used for getting pointers to other singletones
-from enkilib.core.core import core
+# core is main enki.core singletone. It is usually used for getting pointers to other singletones
+from enki.core.core import core
 
 class Plugin:
-    """During initialization, core imports all modules and packages in enkilib/plugins directory,
+    """During initialization, core imports all modules and packages in enki/plugins directory,
     searches for Plugin class in every module and creates an instance
     """
     def __init__(self):
@@ -55,11 +55,11 @@ Now run Enki and check, if you have action in *Help* menu. You even might go to 
 
 ### Add dock widget to the main window
 ```python
-import enkilib.widgets.dockwidget
+import enki.widgets.dockwidget
 
-class MyDock(enkilib.widgets.dockwidget.DockWidget):
+class MyDock(enki.widgets.dockwidget.DockWidget):
     def __init__(self):
-        enkilib.widgets.dockwidget.DockWidget.__init__(self)
+        enki.widgets.dockwidget.DockWidget.__init__(self)
         self.label = QLabel("This is Hello World dock")
         self.setWidget(self.label)
         self.setObjectName("Hello dock")
@@ -102,7 +102,7 @@ class Plugin:
         core.config().flush()
 ```
 Here we dynamically add our option to the main configuration file during first start.
-You also can edit *enkilib/config/enki.default.json*
+You also can edit *enki/config/enki.default.json*
 
 ### Get notified, when something intersting happens
 ```python
@@ -120,7 +120,7 @@ Check the API docs for other useful signals
 
 ### Add my options to the settings dialogue
 ```python
-from enkilib.core.uisettings import TextOption
+from enki.core.uisettings import TextOption
 
 class SettingsPage(QWidget):
     """Settings page for Hello World plugin
