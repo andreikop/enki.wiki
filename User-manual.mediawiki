@@ -1,4 +1,4 @@
-Internal documentation for developers is [[here|http://hlamer.github.com/enki/devindex.html]]
+Internal documentation for developers is [[here|http://enki.rtfd.org]]
 
 The best documentation - clear UI and behaviour. We hope Enki has it.
 This manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, you probably don't need Enki.
@@ -93,6 +93,6 @@ Groups from regular expression match are referenced as ''\{number}''. ''\1'' - f
 === C++ ===
 Use ''Ctrl+I'' to quickly switch between header and implementation
 === Scheme ===
-Enki supports Scheme REPL integration. See [http://hlamer.github.com/enki/scheme.html this page]
+Enki supports Scheme REPL integration. See [http://enki-editor.org/scheme.html this page]
 
 '''If something in Enki is not clear, please ask the team to simplify or document it'''
