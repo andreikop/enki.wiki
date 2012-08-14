@@ -1,7 +1,7 @@
 This page gives very brief introduction to plugin interface. See [plugin API documentation](http://enki.rtfd.org) for full information.
 
 ## Hello world plugin
-Let's create our first plugin. This manual gives step-by-step instructions. Final code may be found at *enki/example-plugin/helloworld.py*. If you want to test it quicly, just copy this file to *enki/plugins/* and restart Enki.
+Let's create our first plugin. This manual gives step-by-step instructions. Final code may be found at *enki/example-plugin/helloworld.py*. If you want to test it quickly, just copy this file to *enki/plugins/* and restart Enki.
 
 ### The beginning
 For creating "Hello, world" plugin, go to Enki sources directory, and create file *enki/plugins/helloworld.py* with the next code:
