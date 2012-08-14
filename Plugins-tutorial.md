@@ -104,7 +104,7 @@ class Plugin:
 Here we dynamically add our option to the main configuration file during first start.
 You also can edit *enki/config/enki.default.json*
 
-### Get notified, when something intersting happens
+### Get notified when something interesting happens
 ```python
 class Plugin:
     def __init__(self):
