@@ -90,6 +90,9 @@ Groups from regular expression match are referenced as ''\{number}''. ''\1'' - f
  result: "foo bar replaced with bar foo"
  </nowiki>
 
+=== Markup languages preview ===
+Enki supports live preview of '''Markdown''', '''reStructuredText''' and '''HTML'''. Press ''Alt+P'' when file is active for opening preview.
+
 === C++ ===
 Use ''Ctrl+I'' to quickly switch between header and implementation
 === Scheme ===
