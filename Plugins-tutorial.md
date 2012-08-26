@@ -62,7 +62,6 @@ class MyDock(enki.widgets.dockwidget.DockWidget):
         enki.widgets.dockwidget.DockWidget.__init__(self,
                                                     core.mainWindow(),
                                                     "Hello dock",
-                                                    "Hello dock",
                                                     QIcon(":enkiicons/help.png"),
                                                     "Alt+H")
         
