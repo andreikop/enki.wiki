@@ -93,6 +93,8 @@ Groups from regular expression match are referenced as ''\{number}''. ''\1'' - f
 === Markup languages preview ===
 Enki supports live preview of '''Markdown''', '''reStructuredText''' and '''HTML'''. Press ''Alt+P'' when file is active for opening preview.
 
+Press ''Alt+Shitf+P'' (or go to ''File''->''Save Preview as HTML'') to save preview as HTML file.
+
 === C++ ===
 Use ''Ctrl+I'' to quickly switch between header and implementation
 === Scheme ===
