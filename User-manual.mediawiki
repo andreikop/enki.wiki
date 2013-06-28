@@ -96,8 +96,11 @@ Enki supports live preview of '''Markdown''', '''reStructuredText''' and '''HTML
 Press ''Alt+Shitf+P'' (or go to ''File''->''Save Preview as HTML'') to save preview as HTML file.
 
 === C++ ===
-Use ''Ctrl+I'' to quickly switch between header and implementation
+Use ''Ctrl+Alt+I'' to quickly switch between header and implementation
 === Scheme ===
 Enki supports Scheme REPL integration. See [http://enki-editor.org/scheme.html this page]
+=== Standard ML (SML) ===
+Enki supports SML REPL integration. See Scheme video. End commands with '';'' to execute it.
+
 
 '''If something in Enki is not clear, please ask the team to simplify or document it'''
