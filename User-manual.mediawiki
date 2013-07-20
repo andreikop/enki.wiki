@@ -90,6 +90,9 @@ Groups from regular expression match are referenced as ''\{number}''. ''\1'' - f
  result: "foo bar replaced with bar foo"
  </nowiki>
 
+==== Rectangular selection ====
+Hold ''Alt'' and use normal selection shortcuts to select rectangular areas of text. I.e. ''Alt+Shift+Down'' expands rectangular selection down one line. Selected text can be deleted. Other edit operations are not supported currently.
+
 === Markup languages preview ===
 Enki supports live preview of '''Markdown''', '''reStructuredText''' and '''HTML'''. Press ''Alt+P'' when file is active for opening preview.
 
