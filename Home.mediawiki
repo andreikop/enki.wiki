@@ -1,1 +1,7 @@
+=== For users ===
 * [[User manual]]
+
+=== For developers ===
+* [[Plugins tutorial]]
+* [[Hacking]]
+* [[Keyboard map]]
