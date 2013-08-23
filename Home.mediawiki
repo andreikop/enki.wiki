@@ -3,5 +3,5 @@
 
 === For developers ===
 * [[Plugins tutorial]]
-* [[Hacking]]
+* [[Hacking guide]]
 * [[Keyboard map]]
