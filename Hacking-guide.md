@@ -1,5 +1,5 @@
 ### Style Guide
-* Use [PEP 8](http://www.python.org/dev/peps/pep-0008/)
+* Follow [PEP 8](http://www.python.org/dev/peps/pep-0008/)
 * Lines up to 120 characters
 * Indent with 4 spaces
 
