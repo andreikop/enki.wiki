@@ -159,3 +159,5 @@ Now go to *Edit->Settings->Hello World*, edit the text and check, if it is updat
 
 Congratulations! We just have created absolutelly useless plugin. And you are ready to create something more valuable.
 Full [plugin API documentation](http://enki.rtfd.org) and Enki team will help you.
+
+Read also about coding style and rules at the [Hacking guide](http://github.com/hlamer/enki/wiki/Hacking-guide).
