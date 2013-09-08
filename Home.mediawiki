@@ -1,5 +1,6 @@
 === For users ===
 * [[User manual]]
+* [[Markdown templates]]
 
 === For developers ===
 * [[Plugins tutorial]]
