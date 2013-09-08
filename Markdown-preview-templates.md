@@ -1,5 +1,3 @@
-# Markdown preview templates
-
 Template is text, which is **pre**pended to source file before processing it with Markdown engine. Text from template is **not saved** to Markdown  (.md) file.
 
 There are 2 (known) cases, when templates are useful:
@@ -23,7 +21,7 @@ There are 2 (known) cases, when templates are useful:
         </style>
     ```
 
-## Your own templates
+### Your own templates
 Currently Enki includes only 2 templates as an examples:
 
 * White on black text style
