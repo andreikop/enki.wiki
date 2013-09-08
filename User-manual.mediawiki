@@ -101,6 +101,8 @@ Enki supports live preview of '''Markdown''', '''reStructuredText''' and '''HTML
 
 Press ''Alt+Shitf+P'' (or go to ''File''->''Save Preview as HTML'') to save preview as HTML file.
 
+See also [[Markdown preview templates]]
+
 === C++ ===
 Use ''Ctrl+Alt+I'' to quickly switch between header and implementation
 === Scheme ===
