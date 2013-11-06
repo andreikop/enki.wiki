@@ -1,17 +1,26 @@
-##RHEL
+##RHEL, CentOS
 only Python 2.6
 
 ## Suse
-older - only Python 2.6
-12.2 - ?
-12.3 - broken PyQt
-13.1 - OK
-Tumbleweed - ?
+* older - not supported by OBS
+* 12.2 - OK
+* 12.3 - broken PyQt
+* 13.1 - OK
+* Tumbleweed - OK
+* Factory - should be OK
 
 ## Debian
-6 - only Python 2.6
-7 -?
+* 6 - only Python 2.6
+* 7 -OK
 
 ## Fedora
+* older - not supported by OBS
+* 18 - ?
+* 19 - ?
 
 ## Ubuntu
+* 12.04 - ?
+* 12.10 - ?
+* 13.04 - ?
+* 13.10 - ?
+* 14.04 - not supported by OBS
