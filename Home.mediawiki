@@ -6,3 +6,4 @@
 * [[Plugins tutorial]]
 * [[Hacking guide]]
 * [[Keyboard map]]
+* [[Distributions]]
