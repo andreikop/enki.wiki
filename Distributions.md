@@ -15,8 +15,8 @@ only Python 2.6
 
 ## Fedora
 * older - not supported by OBS
-* 18 - ?
-* 19 - ?
+* 18 - OK
+* 19 - OK
 
 ## Ubuntu
 * 12.04 - OBS builds empty debs
