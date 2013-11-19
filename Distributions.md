@@ -21,6 +21,6 @@ only Python 2.6
 ## Ubuntu
 * 12.04 - OBS builds empty debs
 * 12.10 - OBS builds empty debs
-* 13.04 - ?
+* 13.04 - OK
 * 13.10 - OK
 * 14.04 - not supported by OBS
