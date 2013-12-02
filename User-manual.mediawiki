@@ -96,11 +96,6 @@ Selected text can be deleted and copy-pasted.
 
 To select rectangle with mouse, hold ''Alt'', ''Shift+Alt'' or ''Ctrl+Alt''. But note, that ''Alt'' and ''Shift+Alt'' may be used by your DE to move the window.
 
-====Rectangular indentation ====
-Select few lines, press ''Tab'' or ''Shift+Tab'' to indent or unindent it by one indentation level.
-
-Select few lines, press ''Space'' to indent and ''Backspace'' to unindent it by one space symbol.
-
 === Markup languages preview ===
 Enki supports live preview of '''Markdown''', '''reStructuredText''' and '''HTML'''. Press ''Alt+P'' when file is active for opening preview.
 
