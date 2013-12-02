@@ -1,6 +1,6 @@
 Internal documentation for developers is [[here|http://enki.rtfd.org]]
 
-The best documentation - clear UI and behaviour. We hope Enki has it.
+The best documentation - clear UI and behavior.
 This manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, you probably don't need Enki.
 But, some topics still should be documented...
 
