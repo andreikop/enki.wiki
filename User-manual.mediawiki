@@ -5,21 +5,15 @@ This manual won't try to describe every button and menu. If you are having probl
 But, some topics still should be documented...
 
 === Focus and navigation ===
-Few tips to minimize mouse usage.
+This section gives a few tips to minimize mouse usage.
 
-You can jump to any '''dock widget''' by pressing its shortcut.
-Example: 
-* ''Alt+F'' - show File browser, move focus to it
+You can open (if the dock is closed) or focus (if the dock is already opened) any '''dock widget''' by pressing its shortcut. For example: 
+* ''Alt+F'' - show File browser (if hidden), then move focus to it.
+* Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to the '''search dialogue''' and set the focus to the ''Search'' line.
+* ''Ctrl+Enter'' - move focus to '''current document'''.
 
-Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to '''search dialogue''' and set focus to ''Search'' line
+To close a dock, press ''Esc''. For example, ''Alt+F, Esc'' closes the File browser. Press ''Shift+Esc'' to '''close all''' visible docks and search dialogs.
 
-''Esc'' '''closes''' focused widget. Example:
-
-* ''Alt+F,Esc'' - close File browser
-
-''Shift+Esc'' '''closes all''' visible docks and search dialogue.
-
-''Ctrl+Enter'' moves focus to '''current document'''
 
 === Files ===
 
