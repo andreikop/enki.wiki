@@ -12,8 +12,9 @@ You can open (if the dock is closed) or focus (if the dock is already opened) an
 * Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to the '''search dialogue''' and set the focus to the ''Search'' line.
 * ''Ctrl+Enter'' - move focus to '''current document'''.
 
-To close a dock, press ''Esc''. For example, ''Alt+F, Esc'' closes the File browser. Press ''Shift+Esc'' to '''close all''' visible docks and search dialogs.
+To close a dock, press ''Esc''. For example, ''Alt+F, Esc'' closes the File browser. Press ''Shift+Esc'' to '''close all visible docks''' and search dialogues.
 
+Enki can't allocate ''Alt+letter'' accelerators for main menu items. But you can '''open main menu''' with ''F10'', then navigate it with arrow keys.
 
 === Files ===
 
