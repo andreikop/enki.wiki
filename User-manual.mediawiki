@@ -105,5 +105,9 @@ Enki supports Scheme REPL integration. See [http://enki-editor.org/scheme.html t
 === Standard ML (SML) ===
 Enki supports SML REPL integration. See Scheme video. End commands with '';'' to execute it.
 
+=== Sessions ===
+Enki preserves set of opened files across Enki restarts in a session file (by default, `session.json` in Enki's configuration directory). If you use multiple instances of Enki or specify filenames for Enki to open in command line, the session might be overwritten.
+
+Use `ENKI_SESSION` environment variable or `-s` (`--session`) command-line option to make named sessions. It simplifies the use of Enki for multiple projects.
 
 '''If something in Enki is not clear, please ask the team to simplify or document it'''
