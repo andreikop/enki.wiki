@@ -41,6 +41,11 @@ Visual mode allows you to select ranges of text to do something with it.
 | V       | Enter Visual Lines mode. In this mode selection always contains complete lines                |
 
 
+### Replace mode
+
+Press `R` to enter Replace mode. In this mode you overwrite text instead of inserting new.
+
+
 ## Motion
 
 * Up:
