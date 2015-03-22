@@ -110,4 +110,7 @@ Enki preserves set of opened files across Enki restarts in a session file (by de
 
 Use ''ENKI_SESSION'' environment variable or ''-s'' (''--session'') command-line option to make named sessions. It simplifies the use of Enki for multiple projects.
 
+=== Vim Mode ===
+Enki supports Vim mode, which allows you to edit text even quicker. Open ''Help'' -> ''Vim mode tutorial'' to get basic idea how to use it and refer to [https://github.com/hlamer/enki/wiki/Vim this page] for full list of supported commands.
+
 '''If something in Enki is not clear, please ask the team to simplify or document it'''
