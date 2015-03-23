@@ -1,4 +1,4 @@
-# Vim mode documentation
+# Vim mode
 
 Welcome to Vim mode reference page. If you don't know what is Vim, what is Vim mode and how to use it, you should:
 
