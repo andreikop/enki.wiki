@@ -1,31 +1,55 @@
-##RHEL
-* older - Python 2.6
-* 7 - to test
+### RHEL
 
-##CentOS
-* older - Python 2.6
-* 7 - to test
+| Version           | Status                                        |
+| ----------------- | --------------------------------------------- |
+| older             | Only Python 2.6                               |
+| 7                 | To test                                       |
 
-## Suse
-* older - not supported by OBS
-* 13.1 - OK
-* 13.2 - to test
-* Tumbleweed - OK
-* Factory - should be OK
 
-## Debian
-* 6 - only Python 2.6
-* 7 -OK
+### CentOS
 
-## Fedora
-* older - not supported by OBS
-* 20 - to test
-* 21 - to test
+| Version           | Status                                        |
+| ----------------- | --------------------------------------------- |
+| older             | Only Python 2.6                               |
+| 7                 | To test                                       |
 
-## Ubuntu
-* 12.04 - OBS builds empty debs. to test
-* 12.10 - not supported by OBS
-* 13.04 - not supported by OBS
-* 13.10 - OK
-* 14.04 - OK
-* 14.10 - to test
+
+### Suse
+
+| Version           | Status                                        |
+| ----------------- | --------------------------------------------- |
+| older             | Not supported by OBS                          |
+| 13.1              | OK                                            |
+| 13.2              | to test                                       |
+| Tumbleweed        | OK                                            |
+| Factory           | should be OK                                  |
+
+
+### Debian
+
+| Version           | Status                                        |
+| ----------------- | --------------------------------------------- |
+| 6                 | Only Python 2.6                               |
+| 7                 | OK                                            |
+| 8                 | Not supported by OBS                          |
+
+
+### Fedora
+
+| Version           | Status                                        |
+| ----------------- | --------------------------------------------- |
+| older             | Not supported by OBS                          |
+| 21                | to test                                       |
+| 22                | to test                                       |
+
+
+### Ubuntu
+
+| Version           | Status                                        |
+| ----------------- | --------------------------------------------- |
+| 12.04             | OBS builds empty builds. To test              |
+| 12.10             | Not supported by OBS                          |
+| 13.04             | Not supported by OBS                          |
+| 13.10             | OK                                            |
+| 14.04             | OK                                            |
+| 14.10             | To test                                       |
