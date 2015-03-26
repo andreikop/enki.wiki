@@ -22,8 +22,9 @@ There are 2 (known) cases, when templates are useful:
     ```
 
 ### Your own templates
-Currently Enki includes only 2 templates as an examples:
+Currently Enki includes only 3 templates as an examples:
 
+* Default
 * White on black text style
 * MathJax script included
 
