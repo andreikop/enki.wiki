@@ -8,6 +8,7 @@ Text editors:
 * [SciTE](http://www.scintilla.org/SciTE.html). Scintilla
 * [khteditor](http://khertan.net/khteditor) In PyQt, for maemo
 * [Sublime](http://www.sublimetext.com/2) Modern text editor. Free but not open source. Seems good
+* [Notepad++](http://notepad-plus-plus.org/) Windows-only, but easy to use.
 
 IDEs:
 
