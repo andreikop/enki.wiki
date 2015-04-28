@@ -39,8 +39,8 @@
 | Version           | Status                                        |
 | ----------------- | --------------------------------------------- |
 | older             | Not supported by OBS                          |
-| 21                | to test                                       |
-| 22                | to test                                       |
+| 20                | Should be OK                                  |
+| 21                | OK                                            |
 
 
 ### Ubuntu
@@ -52,4 +52,5 @@
 | 13.04             | Not supported by OBS                          |
 | 13.10             | OK                                            |
 | 14.04             | OK                                            |
-| 14.10             | To test                                       |
+| 14.10             | Should be OK                                  |
+| 15.04             | OK                                            |
