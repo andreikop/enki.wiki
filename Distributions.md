@@ -47,7 +47,7 @@
 
 | Version           | Status                                        |
 | ----------------- | --------------------------------------------- |
-| 12.04             | OBS builds empty builds. To test              |
+| 12.04             | OBS builds empty builds.                      |
 | 12.10             | Not supported by OBS                          |
 | 13.04             | Not supported by OBS                          |
 | 13.10             | Not supported by OBS                          |
