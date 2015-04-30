@@ -3,7 +3,7 @@
 | Version           | Status                                        |
 | ----------------- | --------------------------------------------- |
 | older             | Only Python 2.6                               |
-| 7                 | Should be OK                                  |
+| 7                 | Must be OK                                    |
 
 
 ### CentOS
@@ -22,7 +22,7 @@
 | 13.1              | OK                                            |
 | 13.2              | OK                                            |
 | Tumbleweed        | OK                                            |
-| Factory           | should be OK                                  |
+| Factory           | Must be OK                                    |
 
 
 ### Debian
@@ -39,7 +39,7 @@
 | Version           | Status                                        |
 | ----------------- | --------------------------------------------- |
 | older             | Not supported by OBS                          |
-| 20                | Should be OK                                  |
+| 20                | Must be OK                                    |
 | 21                | OK                                            |
 
 
@@ -52,5 +52,5 @@
 | 13.04             | Not supported by OBS                          |
 | 13.10             | Not supported by OBS                          |
 | 14.04             | OK                                            |
-| 14.10             | Should be OK                                  |
+| 14.10             | Must be OK                                    |
 | 15.04             | OK                                            |
