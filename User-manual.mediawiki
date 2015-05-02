@@ -7,7 +7,7 @@ But, some topics still should be documented...
 === Focus and navigation ===
 This section gives a few tips to minimize mouse usage.
 
-You can open (if the dock is closed) or focus (if the dock is already opened) any '''dock widget''' by pressing its shortcut. For example: 
+You can open (if the dock is closed) or focus (if the dock is already opened) any '''dock widget''' by pressing its shortcut. For example:
 * ''Alt+F'' - show File browser (if hidden), then move focus to it.
 * Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to the '''search dialogue''' and set the focus to the ''Search'' line.
 * ''Ctrl+Enter'' - move focus to '''current document'''.
@@ -19,7 +19,7 @@ Enki can't allocate ''Alt+letter'' accelerators for main menu items. But you can
 === Files ===
 
 ==== Create file ====
-If enki is executed from console with file names, it creates not existing files. 
+If enki is executed from console with file names, it creates not existing files.
 
 ==== Open file ====
 Open file dialog usually opened in directory, where current file located.
@@ -27,7 +27,7 @@ If you want to open file from some directory, sometimes it's quicker to select i
 file from this directory, and only then press ''Ctrl+O'' or ''Ctrl+L''
 
 ==== Sort opened file list ====
-By default documents are sorted by URI. 
+By default documents are sorted by URI.
 If you want to change sort order (i.e. sort by opening order or file name), rightclick a list item and go to ''Sorting'' menu.
 You also can sort documents manually, by dran-n-dropping items in the list
 
@@ -98,12 +98,16 @@ Press ''Alt+Shitf+P'' (or go to ''File''->''Save Preview as HTML'') to save prev
 
 See also [[Markdown preview templates]]
 
-=== C++ ===
+=== Language specific functionality ===
+==== C++ ====
 Use ''Ctrl+Alt+I'' to quickly switch between header and implementation
-=== Scheme ===
+==== Scheme ====
 Enki supports Scheme REPL integration. See [http://enki-editor.org/scheme.html this page]
-=== Standard ML (SML) ===
+==== Standard ML (SML) ====
 Enki supports SML REPL integration. See Scheme video. End commands with '';'' to execute it.
+==== Python ====
+Enki supports Python intepreter (REPL) integration. See Scheme video.
+If pylint is installed - linter marks will be shown near line numbers.
 
 === Sessions ===
 Enki preserves set of opened files across Enki restarts in a session file (by default, ''session.json'' in Enki's configuration directory). If you use multiple instances of Enki or specify filenames for Enki to open in command line, the session might be overwritten.
