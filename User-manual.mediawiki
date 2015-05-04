@@ -1,47 +1,41 @@
-Internal documentation for developers is [[here|http://enki.rtfd.org]]
+Internal documentation for developers is [[here|http://enki.rtfd.org]].
 
-The best documentation - clear UI and behavior.
-This manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, you probably don't need Enki.
-But, some topics still should be documented...
+The best documentation is a clear UI and consistent behavior. Therefore, this manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, you probably don't need Enki. But, some topics still should be documented...
 
 === Focus and navigation ===
 This section gives a few tips to minimize mouse usage.
 
 You can open (if the dock is closed) or focus (if the dock is already opened) any '''dock widget''' by pressing its shortcut. For example:
-* ''Alt+F'' - show File browser (if hidden), then move focus to it.
-* Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to the '''search dialogue''' and set the focus to the ''Search'' line.
+* ''Alt+F'' - show the File browser (if hidden), then move the focus to it.
+* Press any search or replace shortcut (''Ctrl+F'', ''Shift+Ctrl+R'', ...) to jump to the '''search dialog''' and set the focus to the ''Search'' line.
 * ''Ctrl+Enter'' - move focus to '''current document'''.
 
-To close a dock, press ''Esc''. For example, ''Alt+F, Esc'' closes the File browser. Press ''Shift+Esc'' to '''close all visible docks''' and search dialogues.
+To close a dock, press ''Esc''. For example, ''Alt+F, Esc'' closes the File browser. Press ''Shift+Esc'' to '''close all visible docks''' and search dialogs.
 
-Enki can't allocate ''Alt+letter'' accelerators for main menu items. But you can '''open main menu''' with ''F10'', then navigate it with arrow keys.
+Enki doesn't allocate ''Alt+letter'' accelerators for main menu items. Instead, you can '''open the main menu''' with ''F10'', then navigate through it with the arrow keys.
 
 === Files ===
 
 ==== Create file ====
-If enki is executed from console with file names, it creates not existing files.
+If Enki is executed from the command line with parameters consisting of file names, it creates any files which don't exist.
 
 ==== Open file ====
-Open file dialog usually opened in directory, where current file located.
-If you want to open file from some directory, sometimes it's quicker to select in the opened file list
-file from this directory, and only then press ''Ctrl+O'' or ''Ctrl+L''
+The open file dialog begins in the directory where current file located. If you want to open a file from some other directory, it's usually quicker to select a file from the opened file list which resides in the same directory, then press ''Ctrl+O'' or ''Ctrl+L''.
 
 ==== Sort opened file list ====
-By default documents are sorted by URI.
-If you want to change sort order (i.e. sort by opening order or file name), rightclick a list item and go to ''Sorting'' menu.
-You also can sort documents manually, by dran-n-dropping items in the list
+By default documents are sorted by name. You also can sort documents manually, by drag-n-dropping items in the list of opened files.
 
 ==== Locator ====
-Enki supports classic Open File dialog, which you see when press ''Ctrl+O''. But, it is terrible. With Locator (''Ctrl+L'') you can open files much quicker.
+Enki supports the classic Open File dialog, which you see when press ''Ctrl+O''. But, it is terrible. With the Locator (''Ctrl+L''), you can open files much quicker.
 
 ==== File Browser ====
-File browser supports few shortcuts, which may be used, when tree is focused:
+The File browser supports a few shortcuts which may be used when the tree of files within it is focused:
 {|
 |Backspace || Move one level up
 |-
 |'''~''' (actually, '''`''') || Move to home directory
 |-
-|'''.''' (dot) || Move to directory, in which current file is located
+|'''.''' (dot) || Move to the directory in which current file is located
 |}
 
 === Editing ===
@@ -63,7 +57,7 @@ File browser supports few shortcuts, which may be used, when tree is focused:
 
 ==== Advanced replacements ====
 Enki search functionality supports replacements with escape sequences and groups from regular expression.
-To insert ''\n'' or other sequence, just enter it to the ''Replace'' field. Example:
+To insert ''\n'' or some other sequence, just enter it to the ''Replace'' field. Example:
  <nowiki>
  replace text: "I want to break\nthis line"
  result: "I want to break
@@ -86,35 +80,34 @@ Groups from regular expression match are referenced as ''\{number}''. ''\1'' - f
  </nowiki>
 
 ==== Rectangular selection ====
-Hold ''Alt'' and use normal selection shortcuts to select rectangular areas of text. I.e. ''Alt+Shift+Down'' expands rectangular selection down one line.
-Selected text can be deleted and copy-pasted.
+Hold ''Alt'' and use the normal selection shortcuts to select rectangular areas of text; for example, ''Alt+Shift+Down'' expands the rectangular selection down by one line. The selected text can then be deleted,  copied, or pasted.
 
-To select rectangle with mouse, hold ''Alt'', ''Shift+Alt'' or ''Ctrl+Alt''. But note, that ''Alt'' and ''Shift+Alt'' may be used by your DE to move the window.
+To select a rectangle with the mouse, hold ''Alt'', ''Shift+Alt'' or ''Ctrl+Alt''. Note that ''Alt'' and ''Shift+Alt'' may be used by your OS to move the window.
 
 === Markup languages preview ===
-Enki supports live preview of '''Markdown''', '''reStructuredText''' and '''HTML'''. Press ''Alt+P'' when file is active for opening preview.
+Enki supports live preview of '''Markdown''', '''reStructuredText''' and '''HTML'''. Press ''Alt+P'' when a file is active to open the preview dock.
 
-Press ''Alt+Shitf+P'' (or go to ''File''->''Save Preview as HTML'') to save preview as HTML file.
+Press ''Alt+Shitf+P'' (or go to ''File''->''Save Preview as HTML'') to save the preview as an HTML file.
 
 See also [[Markdown preview templates]]
 
 === Language specific functionality ===
 ==== C++ ====
-Use ''Ctrl+Alt+I'' to quickly switch between header and implementation
+Use ''Ctrl+Alt+I'' to quickly switch between header and implementation.
 ==== Scheme ====
 Enki supports Scheme REPL integration. See [http://enki-editor.org/scheme.html this page]
 ==== Standard ML (SML) ====
-Enki supports SML REPL integration. See Scheme video. End commands with '';'' to execute it.
+Enki supports SML REPL integration. See the Scheme video. End commands with '';'' to execute it.
 ==== Python ====
-Enki supports Python intepreter (REPL) integration. See Scheme video.
-If pylint is installed - linter marks will be shown near line numbers.
+Enki supports Python intepreter (REPL) integration. See the Scheme video.
+If [http://www.pylint.org/ pylint] is installed, linter marks will be shown near line numbers.
 
 === Sessions ===
-Enki preserves set of opened files across Enki restarts in a session file (by default, ''session.json'' in Enki's configuration directory). If you use multiple instances of Enki or specify filenames for Enki to open in command line, the session might be overwritten.
+Enki preserves the set of opened files across Enki restarts in a session file (by default, ''session.json'' in Enki's configuration directory). If you use multiple instances of Enki or specify filenames for Enki to open on the command line, this session file might be overwritten.
 
-Use ''ENKI_SESSION'' environment variable or ''-s'' (''--session'') command-line option to make named sessions. It simplifies the use of Enki for multiple projects.
+Use the ''ENKI_SESSION'' environment variable or the ''-s'' (''--session'') command-line option to make named sessions. It simplifies the use of Enki for multiple projects.
 
 === Vim Mode ===
-Enki supports Vim mode, which allows you to edit text even quicker. Open ''Help'' -> ''Vim mode tutorial'' to get basic idea how to use it and refer to [https://github.com/hlamer/enki/wiki/Vim this page] for full list of supported commands.
+Enki supports Vim mode, which allows you to rapidly edit text. Open ''Help'' -> ''Vim mode tutorial'' for basic information on to use it and refer to [https://github.com/hlamer/enki/wiki/Vim this page] for a full list of supported commands.
 
-'''If something in Enki is not clear, please ask the team to simplify or document it'''
+'''If something in Enki is not clear, please ask the team to simplify or document it'''!
