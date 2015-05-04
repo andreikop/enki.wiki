@@ -95,7 +95,7 @@ See also [[Markdown preview templates]]
 ==== C++ ====
 Use ''Ctrl+Alt+I'' to quickly switch between header and implementation.
 ==== Scheme ====
-Enki supports Scheme REPL integration. See [http://enki-editor.org/scheme.html this page]
+Enki supports Scheme REPL integration. See [http://enki-editor.org/scheme.html this page].
 ==== Standard ML (SML) ====
 Enki supports SML REPL integration. See the Scheme video. End commands with '';'' to execute it.
 ==== Python ====
