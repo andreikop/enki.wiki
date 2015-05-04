@@ -8,7 +8,7 @@ Welcome to the Vim mode reference page. If you don't know what Vim is, what Vim 
 * Spend some time to learn it.
 * Return here to see the full command reference.
 
-Enki is not going to implement the full set of Vim commands, and will not work exactly like Vim; instead, it attempts to be simpler and better. Don't hesitate to open an [issue](https://github.com/hlamer/enki/issues) if you miss some command or have discavered that some command works incorrectly.
+Enki is not going to implement the full set of Vim commands, and will not work exactly like Vim; instead, it attempts to be simpler and better. Don't hesitate to open an [issue](https://github.com/hlamer/enki/issues) if you miss some command or have discovered that some command works incorrectly.
 
 ## Mode switching
 
