@@ -3,7 +3,7 @@ Internal documentation for developers is [[here|http://enki.rtfd.org]].
 The best documentation is a clear UI and consistent behavior. Therefore, this manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, you probably don't need Enki. But, some topics still should be documented...
 
 === Focus and navigation ===
-This section gives a few tips to minimize mouse usage.
+This section gives a few tips to minimize mouse usage. The [[keyboard map]] lists all hotkeys.
 
 You can open (if the dock is closed) or focus (if the dock is already opened) any '''dock widget''' by pressing its shortcut. For example:
 * ''Alt+F'' - show the File browser (if hidden), then move the focus to it.
