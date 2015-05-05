@@ -120,7 +120,7 @@ There are 2 buffers - internal and system. `Ctrl+C`, `Ctrl+X`, `Ctrl+V` work wit
 
 | Command   | Action                                                                                        |
 |:---------:|-----------------------------------------------------------------------------------------------|
-| t{symbol} | Jump up to symbol. I.e. `t` jumps up to the next comma character and `dt` deletes up to it.   |
+| t{symbol} | Jump up to symbol. I.e. `t,` jumps up to the next comma character and `dt,` deletes up to it.   |
 | T{symbol} | Jump back to symbol.                                                                          |
 | f{symbol} | Jump to symbol. (1 character farther than `t{symbol}`                                         |
 | F{symbol} | Jump back to symbol. (1 character farther than `T{symbol}`                                    |
