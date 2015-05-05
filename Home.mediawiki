@@ -1,7 +1,7 @@
 === For users ===
 * [[User manual]]
 * [[Markdown preview templates]]
-* [[Vim mode | Vim]]
+* [[Vim | Vim mode]]
 
 === For developers ===
 * [[Plugins tutorial]]
