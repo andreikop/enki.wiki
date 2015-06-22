@@ -1,0 +1,1 @@
+Enki's powerful editing capabilities combines with `Sphinx's <http://sphinx-doc.org/>`_ beautiful formatting provide the ability to rapid create high-quality documents. See the `tutorial <https://pythonhosted.org/CodeChat/tutorial.html>`_ for detailed instructions.
