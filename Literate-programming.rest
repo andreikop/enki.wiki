@@ -1,1 +1,1 @@
-Enki hosts `CodeChat <https://pythonhosted.org/CodeChat/README.html>`_, a literate programming environments, which transforms your source code into beautiful, expressive documents. See the CodeChat_ home page for more information.
+Enki hosts `CodeChat <https://pythonhosted.org/CodeChat/README.html>`_, a literate programming environment, which transforms source code into beautiful, expressive documents. See the CodeChat_ home page for more information.
