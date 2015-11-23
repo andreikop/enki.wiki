@@ -3,7 +3,7 @@ Internal documentation for developers is [[here|http://enki.rtfd.org]].
 The best documentation is a clear UI and consistent behavior. Therefore, this manual won't try to describe every button and menu. If you are having problems with copy-pasting text and navigation in the main menu, you probably don't need Enki. But, some topics still should be documented...
 
 === Project ===
-Enki doesn't store any project files on a disk like some IDEs do. For Enki project is the current directory. Open a directory with Locator or File Browser or ''Shift+Ctrl+O'' and you'll be able to fuzzy-open files in this directory.
+Enki doesn't store any project files on a disk like some IDEs do. For Enki, the project is the current directory. Open a directory with the Locator or File Browser or ''Shift+Ctrl+O'' and you'll be able to fuzzy-open files in this directory.
 
 
 === Files ===
@@ -97,7 +97,7 @@ To select a rectangle with the mouse, hold ''Alt'', ''Shift+Alt'' or ''Ctrl+Alt'
 Enki supports Vim mode, which allows you to rapidly edit text. Open ''Help'' -> ''Vim mode tutorial'' for basic information on how to use it and refer to [https://github.com/hlamer/enki/wiki/Vim this page] for a full list of supported commands.
 
 === Markup languages preview ===
-Enki supports live preview of '''Markdown''', '''reStructuredText''' and '''HTML'''. Press ''Alt+P'' when a file is active to open the preview dock.
+Enki supports live preview of '''Markdown''', '''reStructuredText''' / [[Sphinx]], and '''HTML'''. Its [[literate programming]] capabilities allow it to view source code as a web page. Press ''Alt+P'' when a file is active to open the preview dock.
 
 Press ''Alt+Shitf+P'' (or go to ''File''->''Save Preview as HTML'') to save the preview as an HTML file.
 
@@ -112,7 +112,7 @@ Enki supports Scheme REPL integration. See [http://enki-editor.org/scheme.html t
 Enki supports SML REPL integration. See the Scheme video. End commands with '';'' to execute it.
 ==== Python ====
 Enki supports Python intepreter (REPL) integration. See the Scheme video.
-If [http://www.pylint.org/ pylint] is installed, linter marks will be shown near line numbers.
+If [http://flake8.readthedocs.org/ flake8] is installed, linter marks will be shown near line numbers.
 
 
 
