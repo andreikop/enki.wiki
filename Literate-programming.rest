@@ -1,1 +1,3 @@
 Enki hosts `CodeChat <https://pythonhosted.org/CodeChat/README.html>`_, a literate programming environment, which transforms source code into beautiful, expressive documents. See the CodeChat_ home page for more information.
+
+Briefly, to use this feature, select ``Settings | Settings...`` from the main menu, then choose the ``Literate Programming`` tab. Enable the checkbox; `install CodeChat <https://pythonhosted.org/CodeChat/docs/install.html>`_ if it isn't available. Check the box. Now, open any `supported source file <http://pythonhosted.org/CodeChat/CodeChat/CommentDelimiterInfo.py.html>`_ then open the Preview dock. Your source code will be rendered as a web page.
