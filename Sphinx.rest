@@ -1,4 +1,4 @@
-Enki's powerful editing capabilities combines with `Sphinx's <http://sphinx-doc.org/>`_ beautiful formatting provide the ability to rapid create high-quality documents. The `tutorial <https://pythonhosted.org/CodeChat/docs/tutorial.html>`_ provides a gentle introduction; this page provides a reference manual.
+"`Sphinx <http://sphinx-doc.org/index.html>`_ is a tool that makes it easy to create intelligent and beautiful documentation" [#]_. It provides additional features lacking basic reStructuredText, including the ability to link together many documents (such as all the files in a program's source code). Enki's powerful editing capabilities combined with `Sphinx's <http://sphinx-doc.org/>`_ beautiful formatting provide the ability to rapidly create high-quality documents. The `tutorial <https://pythonhosted.org/CodeChat/docs/tutorial.html>`_ provides a gentle introduction; this page provides a reference manual.
 
 All Sphinx settings are defined by by selecting ``Settings | Settings...`` from the main menu, then choosing the Sphinx tab. These are:
 
@@ -10,3 +10,5 @@ All Sphinx settings are defined by by selecting ``Settings | Settings...`` from 
 - Advanced mode: You may enter a command line to invoke ``sphinx-build``, along with any project-specific options desired. See the `manual <http://sphinx-doc.org/invocation.html#invocation-of-sphinx-build>`_ for details.
 
 The ``Tools | Set Sphinx path`` menu item sets the Project path to the project directory displayed in the File Browser. This makes switching between several Sphinx projects easier.
+
+.. [#] http://sphinx-doc.org/index.html
