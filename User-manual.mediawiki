@@ -5,7 +5,6 @@ The best documentation is a clear UI and consistent behavior. Therefore, this ma
 === Project ===
 Enki doesn't store any project files on a disk like some IDEs do. For Enki, the project is the current directory. Open a directory with the Locator or File Browser or ''Shift+Ctrl+O'' and you'll be able to fuzzy-open files in this directory.
 
-
 === Files ===
 
 ==== Create file ====
@@ -15,10 +14,10 @@ If Enki is executed from the command line with parameters consisting of file nam
 The open file dialog begins in the directory where current file located. If you want to open a file from some other directory, it's usually quicker to select a file from the opened file list which resides in the same directory, then press ''Ctrl+O'' or ''Ctrl+L''.
 
 ==== Locator ====
-Enki supports the classic Open File dialog, which you see when press ''Ctrl+O''. But is much quicker to open files with Locator. Press ''Ctrl+L'' and try to use fuzzy-search or completable exact match open commands.
+Enki supports the classic Open File dialog, which you see when press ''Ctrl+O''. But is much quicker to open files with the Locator. Press ''Ctrl+L'' and try to use fuzzy-search or completable exact match open commands.
 
 ==== File Browser ====
-The File browser supports a few shortcuts which may be used when the tree of files within it is focused:
+The File browser (shortcut: Alt+F) supports a few shortcuts which may be used when the tree of files within it is focused:
 {|
 |Backspace || Move one level up
 |-
@@ -27,6 +26,7 @@ The File browser supports a few shortcuts which may be used when the tree of fil
 |'''.''' (dot) || Move to the directory in which current file is located
 |}
 
+Use Ctrl+H to focus the file browser's history combo box.
 
 === Sessions ===
 Enki preserves the set of opened files across Enki restarts in a session file (by default, ''session.json'' in Enki's configuration directory). If you use multiple instances of Enki or specify filenames for Enki to open on the command line, this session file might be overwritten.
