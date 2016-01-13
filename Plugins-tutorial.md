@@ -19,7 +19,7 @@ class Plugin:
     def __init__(self):
         QMessageBox.information(core.mainWindow(), "Hello, world", "Plugin loaded")
     
-    def del_(self):
+    def terminate(self):
         """This method is called by core for each plugin during termination
         """
         QMessageBox.information(core.mainWindow(), "Hello, world", "Plugin terminated")
