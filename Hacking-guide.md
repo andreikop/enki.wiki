@@ -3,13 +3,13 @@
 * Lines up to 120 characters
 * Indent with 4 spaces
 
-####Naming
+### Naming
 
 * UpperCamelCase classes and settings in the config
 * lowerCamelCase variables and methods
 * alllowercase modules and packages
 
-####Docstrings
+### Docstrings
 Public core modules and classes shall be **very well** documented as an API for plugin creators. Non-API methods and classes shall not be included to auto-generated documentation.
 
 Other code (plugins and internal core code) is not included to auto-generated documentation, but still has to be documented to improve readability and simplify support.
