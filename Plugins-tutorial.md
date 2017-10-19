@@ -1,15 +1,15 @@
-This page gives very brief introduction to plugin interface. See [plugin API documentation](http://enki.rtfd.org) for full information.
+This page gives a very brief introduction to the plugin interface. See [plugin API documentation](http://enki.rtfd.org) for full information.
 
 ## Hello world plugin
-Let's create our first plugin. This manual gives step-by-step instructions. Final code may be found at *enki/example-plugin/helloworld.py*. If you want to test it quickly, just copy this file to *enki/plugins/* and restart Enki.
+Let's create our first plugin. This manual gives step-by-step instructions. The final code may be found at *enki/example-plugin/helloworld.py*. If you want to test it quickly, just copy this file to *enki/plugins/* and restart Enki.
 
 ### The beginning
-For creating "Hello, world" plugin, go to Enki sources directory, and create file *enki/plugins/helloworld.py* with the next code:
+For creating the "Hello, world" plugin, go to Enki sources directory, and create file *enki/plugins/helloworld.py* with the next code:
 
 ```python
 from PyQt4.QtGui import QMessageBox
 
-# core is main enki.core singletone. It is usually used for getting pointers to other singletones
+# core is main enki.core singletone. It is usually used for getting pointers to other singletons
 from enki.core.core import core
 
 class Plugin:
@@ -24,7 +24,7 @@ class Plugin:
         """
         QMessageBox.information(core.mainWindow(), "Hello, world", "Plugin terminated")
 ```
-Now restart Enki and see, that your plugin is loaded
+Now restart Enki and see, if your plugin is loaded.
 
 ### Add new action to the main menu
 
@@ -49,9 +49,9 @@ class Plugin:
         QMessageBox.information(core.mainWindow(), "Hello, world", "Menu action has been triggered!")
 
 ```
-Don't forget to add import QIcon at the top of file.
+Don't forget to add `import QIcon` at the top of the file.
 
-Now run Enki and check, if you have action in *Help* menu. You even might go to *Settings->Application shortcuts* and set new shortcut for it.
+Now run Enki and check, if you have a new action in the *Help* menu. You even might go to *Settings->Application shortcuts* and set a new shortcut for it.
 
 ### Add dock widget to the main window
 ```python
@@ -157,7 +157,7 @@ class Plugin:
 Now go to *Edit->Settings->Hello World*, edit the text and check, if it is updated on UI. Than restart Enki and check, if new value has been loaded from settings.
 
 
-Congratulations! We just have created absolutelly useless plugin. And you are ready to create something more valuable.
+Congratulations! We just have created an absolutely useless plugin. And you are ready to create something more valuable.
 Full [plugin API documentation](http://enki.rtfd.org) and Enki team will help you.
 
 Read also about coding style and rules at the [Hacking guide](http://github.com/hlamer/enki/wiki/Hacking-guide).
