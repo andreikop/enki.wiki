@@ -11,6 +11,7 @@ At minimum the plugin needs the following attributes:
 
 ```python
 """A docstring describing the plugin in one sentence"""
+
 __pluginname__ = "PLUGINNAME"
 __author__ = "AUTHOR"
 __version__ = "VERSION"
@@ -37,12 +38,12 @@ For creating the "Hello, world" plugin, go to Enki sources directory, and create
 """A hello world plugin for Enki"""
 from PyQt5.QtWidgets import QMessageBox
 
+# core is main enki.core singleton. It is usually used for getting pointers to other singletons
+from enki.core.core import core
+
 __pluginname__ = "Hello World"
 __author__ = "Hello Author"
 __version__ = "0.0.1"
-
-# core is main enki.core singleton. It is usually used for getting pointers to other singletons
-from enki.core.core import core
 
 class Plugin:
     """During initialization, core imports all modules and packages in enki/plugins directory,
@@ -84,7 +85,7 @@ class Plugin:
 
 Don't forget to add `import QIcon` at the top of the file.
 
-Now disable and activate the plugin. Look, if you have a new action in the *Help* menu. You even might go to *Settings > Application shortcuts* and set a new shortcut for it.
+Restart Enki and look, if you have a new action in the *Help* menu. You even might go to *Settings > Application shortcuts* and set a new shortcut for it.
 
 ### Add dock widget to the main window
 
@@ -194,7 +195,7 @@ class Plugin:
         dialog.appendOption(TextOption(dialog, core.config(), "HelloWorld/VeryImportantOption", page.edit))
 ```
 
-Now go to *Edit > Settings > Hello World*, edit the text and check, if it is updated on UI. Then reload the plugin and check, if the new value has been loaded from settings.
+Now go to *Edit > Settings > Hello World*, edit the text and check, if it is updated on UI. Then restart Enki and check, if the new value has been loaded from settings.
 
 Congratulations! We just have created an absolutely useless plugin. And you are ready to create something more valuable.
 Full [plugin API documentation](http://enki.rtfd.org) and Enki team will help you.
