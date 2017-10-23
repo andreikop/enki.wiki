@@ -1,5 +1,7 @@
 Text editors:
 
+* [Atom](http://atom.io)
+* [Sublime Text](http://sublimetext.com)
 * vim
 * emacs
 * [jEdit](http://www.jedit.org/). In java. Extensible with plugins.
