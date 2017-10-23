@@ -1,15 +1,42 @@
 This page gives a very brief introduction to the plugin interface. See [plugin API documentation](http://enki.rtfd.org) for full information.
 
-## Hello world plugin
-Let's create our first plugin. This manual gives step-by-step instructions. The final code may be found at *enki/example-plugin/helloworld.py*. If you want to test it quickly, just copy this file to *enki/plugins/* and restart Enki.
+An Enki plugin is a Python package, that implements a `Plugin` class. If it is placed in the `userplugins` directory it can be activated in the plugin manager. You can find the location of that directory in the *Settings > Plugins*. On Linux, macOS you will find this directory under `/home/USERNAME/.config/enki/userplugins/`; on Windows you will find it under `C:\Users\USERNAME\.config\enki\userplugins`. (Enki has another plugin directory under `enki/plugins`. Plugins placed there are always loaded on startup. In most cases, it is better to place plugins in the `userplugins` directory. The `enki/plugins` directory should only be used by Enki developers.)
 
-### The beginning
-For creating the "Hello, world" plugin, go to Enki sources directory, and create file *enki/plugins/helloworld.py* with the next code:
+At minimum the plugin needs the following attributes:
 
 ```python
-from PyQt4.QtGui import QMessageBox
+"""A docstring describing the plugin in one sentence"""
+__pluginname__ = "PLUGINNAME"
+__author__ = "AUTHOR"
+__version__ = "VERSION"
 
-# core is main enki.core singletone. It is usually used for getting pointers to other singletons
+class Plugin:
+  def __init__(self):
+  	pass
+  
+  def terminate:
+    pass
+```
+
+The `Plugin` class needs the two methods defined, they are called when the plugin is loaded and unloaded, respectively. 
+
+## Hello world plugin
+
+Let's create our first plugin. This manual gives step-by-step instructions. The final code may be found at [enki/example-plugin/helloworld.py](https://raw.githubusercontent.com/andreikop/enki/master/enki/example-plugin/helloworld.py) in Enki's Git repository. If you want to test it quickly, just copy this file to `userplugins` and activate the plugin under *Settings > Plugins*.
+
+### The beginning
+
+For creating the "Hello, world" plugin, go to Enki sources directory, and create a file `helloworld.py` in the `userplugins` directory with the next code:
+
+```python
+"""A hello world plugin for Enki"""
+from PyQt5.QtWidgets import QMessageBox
+
+__pluginname__ = "Hello World"
+__author__ = "Hello Author"
+__version__ = "0.0.1"
+
+# core is main enki.core singleton. It is usually used for getting pointers to other singletons
 from enki.core.core import core
 
 class Plugin:
@@ -24,7 +51,8 @@ class Plugin:
         """
         QMessageBox.information(core.mainWindow(), "Hello, world", "Plugin terminated")
 ```
-Now restart Enki and see, if your plugin is loaded.
+
+Now activate the plugin under *Settings > Plugins* and see, if your plugin is loaded.
 
 ### Add new action to the main menu
 
@@ -47,13 +75,14 @@ class Plugin:
         """Handler for main menu action
         """
         QMessageBox.information(core.mainWindow(), "Hello, world", "Menu action has been triggered!")
-
 ```
+
 Don't forget to add `import QIcon` at the top of the file.
 
-Now run Enki and check, if you have a new action in the *Help* menu. You even might go to *Settings->Application shortcuts* and set a new shortcut for it.
+Now disable and activate the plugin. Look, if you have a new action in the *Help* menu. You even might go to *Settings > Application shortcuts* and set a new shortcut for it.
 
 ### Add dock widget to the main window
+
 ```python
 import enki.widgets.dockwidget
 
@@ -80,6 +109,7 @@ class Plugin:
 ```
 
 ### Read and write settings from the config
+
 ```python
 class Plugin:
     def __init__(self):
@@ -102,10 +132,12 @@ class Plugin:
         # if settings has been edited with main settings dialogue, it will be flushed automatically
         core.config().flush()
 ```
-Here we dynamically add our option to the main configuration file during first start.
-You also can edit *enki/config/enki.default.json*
+
+Here we dynamically add our option to the main configuration file during the first start.
+You also can edit `enki/config/enki.default.json`
 
 ### Get notified when something interesting happens
+
 ```python
 class Plugin:
     def __init__(self):
@@ -117,9 +149,11 @@ class Plugin:
         if new is not None:
             core.mainWindow().appendMessage("Current file is '%s'" % new.fileName(), 1000)
 ```
+
 Check the API docs for other useful signals
 
 ### Add my options to the settings dialogue
+
 ```python
 from enki.core.uisettings import TextOption
 
@@ -154,8 +188,8 @@ class Plugin:
         # Options
         dialog.appendOption(TextOption(dialog, core.config(), "HelloWorld/VeryImportantOption", page.edit))
 ```
-Now go to *Edit->Settings->Hello World*, edit the text and check, if it is updated on UI. Than restart Enki and check, if new value has been loaded from settings.
 
+Now go to *Edit > Settings > Hello World*, edit the text and check, if it is updated on UI. Then reload the plugin and check, if the new value has been loaded from settings.
 
 Congratulations! We just have created an absolutely useless plugin. And you are ready to create something more valuable.
 Full [plugin API documentation](http://enki.rtfd.org) and Enki team will help you.
