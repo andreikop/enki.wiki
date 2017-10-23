@@ -1,6 +1,11 @@
 This page gives a very brief introduction to the plugin interface. See [plugin API documentation](http://enki.rtfd.org) for full information.
 
-An Enki plugin is a Python package, that implements a `Plugin` class. If it is placed in the `userplugins` directory it can be activated in the plugin manager. You can find the location of that directory in the *Settings > Plugins*. On Linux, macOS you will find this directory under `/home/USERNAME/.config/enki/userplugins/`; on Windows you will find it under `C:\Users\USERNAME\.config\enki\userplugins`. (Enki has another plugin directory under `enki/plugins`. Plugins placed there are always loaded on startup. In most cases, it is better to place plugins in the `userplugins` directory. The `enki/plugins` directory should only be used by Enki developers.)
+An Enki plugin is a Python package, that implements a `Plugin` class. If it is placed in the `userplugins` directory it can be activated in the plugin manager. On Linux, macOS you will find this directory under `/home/USERNAME/.config/enki/userplugins/`; on Windows you will find it under `C:\Users\USERNAME\.config\enki\userplugins`. You can find the location of that directory in the *Settings > Plugins*.
+
+
+
+(Enki has another plugin directory under `enki/plugins`. Plugins placed there are always loaded on startup. In most cases, it is better to place plugins in the `userplugins` directory. The `enki/plugins` directory should only be used by Enki developers.)
+
 
 At minimum the plugin needs the following attributes:
 
