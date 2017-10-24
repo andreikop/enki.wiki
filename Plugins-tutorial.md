@@ -2,7 +2,7 @@ This page gives a very brief introduction to the plugin interface. See [plugin A
 
 An Enki plugin is a Python package, that implements a `Plugin` class. If it is placed in the `userplugins` directory it can be activated in the plugin manager. On Linux, macOS you will find this directory under `/home/USERNAME/.config/enki/userplugins/`; on Windows you will find it under `C:\Users\USERNAME\.config\enki\userplugins`. You can find the location of that directory in the *Settings > Plugins*.
 
-
+![Path to userplugins directory](https://rockiger.com/static/enki/path-to-userplugins.png)
 
 (Enki has another plugin directory under `enki/plugins`. Plugins placed there are always loaded on startup. In most cases, it is better to place plugins in the `userplugins` directory. The `enki/plugins` directory should only be used by Enki developers.)
 
@@ -59,6 +59,8 @@ class Plugin:
 ```
 
 Now activate the plugin under *Settings > Plugins* and see, if your plugin is loaded.
+
+![Hello World plugin in pluginmanager](https://rockiger.com/static/enki/hello-world-inactive.png)
 
 ### Add new action to the main menu
 
