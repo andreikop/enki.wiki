@@ -5,6 +5,7 @@
 
 === For developers ===
 * [[Plugins tutorial]]
+* [[Submitting a Pugin]]
 * [[Hacking guide]]
 * [[Keyboard map]]
 * [[Distributions]]
