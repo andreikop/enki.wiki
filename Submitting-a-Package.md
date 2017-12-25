@@ -47,5 +47,5 @@ If your plugin is ready for deployment create a release with a [semantic version
 ```
 Important: Add the url of the release zip as the download url.
 
-5. Submit a pull request
+## 5. Submit a pull request
 Submit a pull request to [enki-plugin-repository](https://github.com/rockiger/enki-plugin-repository)
